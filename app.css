@@ -11,23 +11,27 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
-nav {
-    position: relative;
-}
 
-.nav1 {
+
+
+
+nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 15px 70px 0 70px;
     background-color: white;
+    height: 13%;
     position: fixed;
     top: 0;
-    right: 0;
-    width: 100%;
-    height: 13%;
+    left: 0;
     margin-right: 40px;
+    /* max-width: 1440px; */
+    margin: 0 auto;
+    width: 100%;
+
 }
+
 
 .nav-logo {
     font-size: 26px;
@@ -38,6 +42,7 @@ nav {
     display: flex;
     gap: 25px;
 
+
 }
 
 .nav-links button {
@@ -46,6 +51,7 @@ nav {
     font-size: 24px;
     font-weight: 600;
     border: none;
+    cursor: pointer;
 }
 
 .nav-btns a .btn1 {
@@ -84,8 +90,10 @@ nav {
     display: flex;
     justify-content: space-between;
     background: linear-gradient(180deg, white, #2f105d);
-    margin-top: 60px;
+    padding-top: 100px;
     gap: 100px;
+    max-width: 1440px;
+    margin: 0 auto;
 }
 
 .hero-con {
@@ -121,6 +129,11 @@ nav {
     padding-right: 50px;
     padding-left: 50px;
     margin-top: 20px;
+}
+
+.features {
+    max-width: 1440px;
+    margin: 0 auto;
 }
 
 .section-1 {
@@ -192,6 +205,8 @@ nav {
     display: flex;
     justify-content: space-between;
     background-color: #463a57;
+    max-width: 1440px;
+    margin: 0 auto;
 }
 
 .section2-1-image img {
@@ -236,6 +251,7 @@ nav {
 
 .section3-images img {
     width: 250px;
+    height: 250px;
     object-fit: cover;
     border-radius: 50%;
     display: block;
@@ -247,6 +263,8 @@ nav {
     align-items: center;
     margin-left: 80px;
     margin-right: 80px;
+    max-width: 1440px;
+    margin: 0 auto;
 }
 
 .section3-images h3 {
@@ -262,6 +280,8 @@ nav {
 
 .section4 {
     background-color: #3d324e;
+    max-width: 1440px;
+    margin: 0 auto;
 }
 
 .section4-1 {
@@ -295,6 +315,8 @@ nav {
     align-items: center;
     margin-left: 10px;
     margin-right: 10px;
+    max-width: 1440px;
+    margin: 0 auto;
 }
 
 
@@ -315,19 +337,23 @@ nav {
     margin-left: 5px;
     margin-right: 5px;
     width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
 }
 
 .review img {
-    width: 12%;
-    border-radius: 50%;
+    width: 90px;
+    height: 90px;
     object-fit: cover;
+    border-radius: 50%;
     margin: 30px 0 20px 0;
 }
 
 .review-2 img {
-    width: 12%;
-    border-radius: 50%;
+    width: 90px;
+    height: 90px;
     object-fit: cover;
+    border-radius: 50%;
     margin: 30px 0 20px 0;
 }
 
@@ -370,6 +396,8 @@ footer {
     background-color: #2f105d;
     color: white;
     padding: 15px;
+    max-width: 1440px;
+    margin: 0 auto;
 }
 
 .footer-content {
@@ -377,6 +405,8 @@ footer {
     justify-content: space-around;
     align-items: center;
     gap: 10px;
+    max-width: 1440px;
+    margin: 0 auto;
 }
 
 .newsletter {
